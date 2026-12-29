@@ -1,0 +1,10 @@
+<resources>
+    <style name="MiteListTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#151722</item>
+        <item name="android:statusBarColor">#151722</item>
+        <item name="android:navigationBarColor">#151722</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorAccent">#8959ED</item>
+    </style>
+</resources>
